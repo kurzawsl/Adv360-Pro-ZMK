@@ -8,7 +8,7 @@
 
 / {
     behaviors {
-      #include "macros.dtsi"
+      #include "macros-windows.dtsi"
       #include "version.dtsi"
 
       hm: homerow_mods {
@@ -30,7 +30,7 @@
       bindings = <
         &kp EQUAL &kp N1 &kp N2 &kp N3 &kp N4 &kp N5 &kp F19 &mo 3 &kp N6 &kp N7 &kp N8 &kp N9 &kp N0 &kp MINUS
         &kp TAB &kp Q &kp W &kp E &kp R &kp T &kp LG(LA(LC(LS(F7)))) &none &kp Y &kp U &kp I &kp O &kp P &kp BSLH
-        &kp ESC &kp A &kp S &kp D &kp F &kp G &kp LGUI &kp LCTRL &kp LALT &kp LGUI &mo 8 &kp RGUI &kp H &kp J &kp K &kp L &kp SEMI &kp SQT
+        &kp ESC &kp A &kp S &kp D &kp F &kp G &kp LCTRL &kp LCTRL &kp LALT &kp LGUI &mo 8 &kp RCTRL &kp H &kp J &kp K &kp L &kp SEMI &kp SQT
         &kp LSHFT &kp Z &kp X &kp C &kp V &kp B &mo 7 &mo 6 &kp N &kp M &kp COMMA &kp DOT &kp FSLH &kp RSHFT
         &mo 2 &kp GRAVE &kp F18 &kp LEFT &kp RIGHT &kp BSPC &lt_hp 1 DEL &mo 4 &mo 5 &kp ENTER &kp SPACE &kp UP &kp DOWN &kp LBKT &kp RBKT &mo 2
       >;
@@ -39,10 +39,10 @@
       display-name = "Select";
       bindings = <
         &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans
-        &trans &trans &trans &trans &trans &trans &trans &kp LG(A) &kp LA(DOWN) &kp LS(LA(LEFT)) &kp LS(UP) &kp LS(LA(RIGHT)) &kp LA(UP) &trans
-        &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &kp LS(LG(LEFT)) &kp LS(LEFT) &kp LS(DOWN) &kp LS(RIGHT) &kp LS(LG(RIGHT)) &kp LS(LC(G))
-        &trans &trans &trans &trans &trans &trans &trans &kp BSPC &kp LS(LG(HOME)) &m_0 &kp LC(LG(G)) &kp LC(G) &kp LS(LG(END)) &trans
-        &trans &trans &trans &trans &trans &trans &trans &trans &kp LG(V) &kp LG(X) &kp LG(C) &kp LS(LG(UP)) &kp LS(LG(DOWN)) &trans &trans &kp LG(LA(LC(LS(F1))))
+        &trans &trans &trans &trans &trans &trans &trans &kp LC(A) &kp LC(LS(W)) &kp LC(LS(LEFT)) &kp LS(UP) &kp LC(LS(RIGHT)) &kp LC(W) &trans
+        &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &kp LS(HOME) &kp LS(LEFT) &kp LS(DOWN) &kp LS(RIGHT) &kp LS(END) &kp LA(LS(J))
+        &trans &trans &trans &trans &trans &trans &trans &kp DEL &kp LC(LS(HOME)) &m_0 &kp LC(LA(LS(J))) &kp LA(J) &kp LC(LS(END)) &trans
+        &trans &trans &trans &trans &trans &trans &trans &trans &kp LC(V) &kp LC(X) &kp LC(C) &kp LC(LS(UP)) &kp LC(LS(DOWN)) &trans &trans &kp LG(LA(LC(LS(F1))))
       >;
     };
     fn {
@@ -68,22 +68,22 @@
     extra1 {
       display-name = "Nav";
       bindings = <
-        &trans &trans &trans &trans &trans &trans &trans &trans &kp F13 &kp F14 &kp F15 &kp LG(LBKT) &kp LG(RBKT) &kp F20
-        &trans &trans &trans &trans &trans &trans &trans &kp LG(BSPC) &kp LC(LS(UP)) &kp LA(LEFT) &kp UP &kp LA(RIGHT) &kp LC(LS(DOWN)) &kp LA(LG(RET))
-        &trans &trans &trans &trans &trans &trans &trans &trans &trans &kp LG(Z) &kp LG(LS(Z)) &kp LG(D) &kp LG(LEFT) &kp LEFT &kp DOWN &kp RIGHT &kp LG(RIGHT) &kp LS(RET)
-        &trans &trans &trans &trans &trans &trans &trans &kp LC(SEMI) &kp LG(HOME) &kp BSPC &kp LA(BSPC) &kp LA(DEL) &kp LG(END) &m_1
-        &trans &trans &trans &trans &trans &trans &trans &trans &m_2 &kp LS(LG(RET)) &kp LC(SPACE) &kp LS(LG(UP)) &kp LS(LG(DOWN)) &kp PG_UP &kp PG_DN &kp LG(LA(LC(LS(F2))))
+        &trans &trans &trans &trans &trans &trans &trans &trans &kp LG(N1) &kp LC(ESC) &kp LG(N2) &kp LC(LA(LEFT)) &kp LC(LA(RIGHT)) &kp LG(N3)
+        &trans &trans &trans &trans &trans &trans &trans &kp LC(Y) &kp LA(UP) &kp LC(LEFT) &kp UP &kp LC(RIGHT) &kp LA(DOWN) &kp LC(LA(RET))
+        &trans &trans &trans &trans &trans &trans &trans &trans &trans &kp LC(Z) &kp LC(LS(Z)) &kp LC(D) &kp HOME &kp LEFT &kp DOWN &kp RIGHT &kp END &kp LS(RET)
+        &trans &trans &trans &trans &trans &trans &trans &kp LC(SEMI) &kp LC(HOME) &kp BSPC &kp LC(BSPC) &kp LC(DEL) &kp LC(END) &m_1
+        &trans &trans &trans &trans &trans &trans &trans &trans &m_2 &kp LC(LS(RET)) &kp LC(SPACE) &kp LC(LS(UP)) &kp LC(LS(DOWN)) &kp PG_UP &kp PG_DN &kp LG(LA(LC(LS(F2))))
       >;
     };
 
     extra2 {
       display-name = "IDE";
       bindings = <
-        &trans &kp LG(N1) &kp LA(F12) &kp LA(F1) &kp LG(L) &kp LS(LG(F12)) &trans &trans &trans &trans &trans &trans &trans &trans
-        &kp LC(TAB) &kp LG(LS(A)) &kp LG(W) &kp LG(E) &kp LG(LS(E)) &kp LS(LG(T)) &kp LA(LG(K)) &trans &trans &trans &trans &trans &trans &trans
-        &kp LS(ESC) &macro_shift2 &kp LG(F12) &kp LG(B) &kp LA(F7) &kp LA(LG(B)) &kp LG(ESC) &trans &kp LC(R) &trans &trans &trans &trans &trans &trans &trans &trans &trans
-        &kp LC(LS(R)) &kp LG(LBKT) &kp LG(RBKT) &kp LG(O) &kp LG(LS(O)) &kp F2 &kp LC(H) &trans &trans &trans &trans &trans &trans &trans
-        &kp LG(LA(LC(LS(F4)))) &trans &kp LS(F2) &kp LG(LA(LC(LS(LEFT)))) &kp LG(LA(LC(LS(RIGHT)))) &kp F1 &kp LA(SPACE) &kp LG(P) &trans &trans &trans &trans &trans &trans &trans &trans
+        &trans &kp LA(N1) &kp LA(F12) &kp LA(F1) &kp LC(G) &kp LC(LS(F12)) &trans &trans &trans &trans &trans &trans &trans &trans
+        &kp LC(TAB) &kp LC(LS(A)) &kp LC(F4) &kp LC(E) &kp LC(LS(E)) &kp LC(LS(T)) &kp LC(LA(K)) &trans &trans &trans &trans &trans &trans &trans
+        &kp LS(ESC) &macro_shift2 &kp LC(F12) &kp LC(B) &kp LA(F7) &kp LC(LA(B)) &kp LC(ESC) &trans &kp LC(F5) &trans &trans &trans &trans &trans &trans &trans &trans &trans
+        &kp LC(LS(F10)) &kp LC(LA(LEFT)) &kp LC(LA(RIGHT)) &kp LC(N) &kp LC(LS(N)) &kp F2 &kp LC(H) &trans &trans &trans &trans &trans &trans &trans
+        &kp LG(LA(LC(LS(F4)))) &trans &kp LS(F2) &kp LA(LEFT) &kp LA(RIGHT) &kp LC(Q) &kp LC(LS(I)) &kp LC(P) &trans &trans &trans &trans &trans &trans &trans &trans
       >;
     };
 
@@ -112,10 +112,10 @@
       display-name = "Code";
       bindings = <
         &kp LA(F8) &kp LC(LA(LG(N1))) &kp LC(LA(LG(N2))) &kp LC(LA(LG(N3))) &kp LC(LA(LG(N4))) &kp LC(LA(LG(N5))) &trans &trans &trans &trans &trans &trans &trans &trans
-        &kp LG(J) &kp LG(FSLH) &kp LA(LG(T)) &kp LA(LG(M)) &kp LS(F6) &kp LC(T) &kp LG(K) &trans &trans &trans &trans &trans &trans &trans
-        &kp LG(F2) &kp LA(RET) &kp LS(LG(RET)) &kp LA(LG(N)) &kp LA(LG(L)) &kp LG(N) &kp LS(LG(K)) &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans
-        &kp LA(F9) &kp LG(DEL) &kp LA(LG(V)) &kp LC(G) &kp LC(LA(O)) &kp LG(F8) &trans &trans &trans &trans &trans &trans &trans &trans
-        &kp LG(LA(LC(LS(F6)))) &kp LA(LG(R)) &kp LS(F8) &kp F8 &kp F7 &kp LC(LS(R)) &kp LC(R) &kp LC(LS(D)) &trans &trans &trans &trans &trans &trans &trans &trans
+        &kp LC(J) &kp LC(FSLH) &kp LC(LA(T)) &kp LC(LA(M)) &kp LS(F6) &kp LC(LA(LS(T))) &kp LC(K) &trans &trans &trans &trans &trans &trans &trans
+        &kp LC(F2) &kp LA(RET) &kp LC(LS(RET)) &kp LC(LA(N)) &kp LC(LA(L)) &kp LA(INS) &kp LC(LS(K)) &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans
+        &kp LA(F9) &kp LA(DEL) &kp LC(LA(V)) &kp LA(J) &kp LC(LA(O)) &kp LC(F8) &trans &trans &trans &trans &trans &trans &trans &trans
+        &kp LG(LA(LC(LS(F6)))) &kp F9 &kp LS(F8) &kp F8 &kp F7 &kp LC(LS(F10)) &kp LC(F5) &kp LS(F9) &trans &trans &trans &trans &trans &trans &trans &trans
       >;
     };
   };
